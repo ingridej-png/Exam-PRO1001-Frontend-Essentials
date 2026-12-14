@@ -1,0 +1,148 @@
+/* DESIGN VARIABLES */
+
+:root {
+    /* Colours */
+    --background-color: #F7F5F0; /* warm white */
+    --text-color: #220011; /* dark burgundy */
+    --primary-color: #B6A58D; /* warm beige */
+    --secondary-color: #D8D0C4; /* soft beige */
+    --contrast-color: #660033; /* burgundy */
+
+    /* Fonts */
+    --heading-font: 'DM Serif Display', serif;
+    --body-font: 'DM Sans', sans-serif;
+
+    /* Typography – Desktop */
+    --h1-size: 64px;
+    --h2-size: 40px;
+    --h3-size: 26px;
+    --h4-size: 20px;
+    --body-size: 18px;
+    --small-size: 14px;
+    --nav-size: 16px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap');
+
+
+h1, h2, h3, h4 {
+    font-family: var(--heading-font);
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--text-color);
+}
+
+h1 {
+    font-size: var(--h1-size);
+}
+
+h2 {
+    font-size: var(--h2-size);
+}
+
+h3 {
+    font-size: var(--h3-size);
+}
+
+h4 {
+    font-size: var(--h4-size);
+}
+
+p {
+    font-family: var(--body-font);
+    font-size: var(--body-size);
+    color: var(--text-color);
+}
+
+small {
+    font-size: var(--small-size);
+}
+
+nav {
+    font-family: var(--body-font);
+    font-size: var(--nav-size);
+}
+
+
+/* HEADER */
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 24px 5%;
+}
+
+/* LOGO */
+
+.logo {
+    font-family: var(--heading-font);
+    font-size: 26px;
+    color: var(--contrast-color);
+    text-decoration: none;
+}
+
+/* NAVIGATION */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+/* BOOKING BUTTON */
+
+.book-button {
+    background-color: var(--contrast-color);
+    color: #F7F5F0;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-family: var(--body-font);
+    font-size: var(--nav-size);
+}
+
+
+/* Navigation */
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.main-nav a {
+    display: inline-block;
+    padding: 10px 14px;
+    font-family: var(--body-font);
+    font-size: var(--nav-size);
+    color: var(--text-color);
+    text-decoration: none;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+/* Default */
+.main-nav a:link,
+.main-nav a:visited {
+    color: var(--text-color);
+}
+
+/* Hover */
+.main-nav a:hover {
+    text-shadow: 0 2px 8px rgba(102, 0, 51, 0.25);
+}
+
+/* Clicked */
+.main-nav a:active {
+    color: var(--contrast-color);
+}
+
+/* Current page */
+.main-nav a[aria-current="page"] {
+    color: var(--contrast-color);
+    border-color: var(--contrast-color);
+    border-radius: 12px;
+}
