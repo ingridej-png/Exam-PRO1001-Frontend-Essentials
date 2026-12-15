@@ -1,3 +1,9 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 /* DESIGN VARIABLES */
 
 :root {
@@ -145,4 +151,70 @@ nav {
     color: var(--contrast-color);
     border-color: var(--contrast-color);
     border-radius: 12px;
+}
+
+/*BUTTONS*/
+
+button {
+    font-family: var(--body-font);
+    font-size: var(--body-size);
+    background-color: var(--contrast-color);
+    color: var(--background-color);
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+    border-radius: 8px;
+}
+
+.button:hover {
+    background-color: var(--secondary-color);
+    color: var(--contrast-color);
+    border-color: var(--secondary-color);
+    box-shadow: 0 4px 6px rgba(34, 0, 17, 0.2);
+}
+
+.button:active {
+    background-color: var(--background-color);
+    color: var(--contrast-color);
+    border-color: var(--contrast-color);
+    box-shadow: none;
+}
+
+.button:focus-visible {
+    outline: 3px solid var(--contrast-color);
+    outline-offset: 4px;
+}
+
+/* Home page */
+
+.main-homepage {
+    text-align: center;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+/* About page */
+
+
+/* Classes page */
+
+
+/* Booking page */
+
+
+/* Footer */
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    text-align: left;
+    padding: 20px 5%;
+    font-size: var(--small-size);
+    width: 100%;
+
 }
