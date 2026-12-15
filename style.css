@@ -164,6 +164,7 @@ button {
     padding: 12px 24px;
     cursor: pointer;
     border-radius: 8px;
+    margin: 10px 10px;
 }
 
 .button:hover {
@@ -191,12 +192,55 @@ button {
     text-align: center;
 }
 
+
+
+.main-homepage h1 {
+    margin-bottom: 8px;
+}
+
 .hero {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
 }
+
+.hero h2 {
+    margin-bottom: 5px;
+}
+
+.hero p {
+    margin: 12px 60px;
+    max-width: 600px;
+}
+
+.dance-image {
+    width: 100%;
+    max-width: 900px;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    filter: grayscale(100%);
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    margin: 0;
+}
+
+.image-container h2 {
+   position: absolute;
+   bottom: 30px;
+   left: 0;
+   width: 100%;
+   text-align: center;
+   color: var(--background-color);
+   font-size: var(--h2-size);
+   margin: 0;
+}
+
 
 /* About page */
 
@@ -214,7 +258,9 @@ footer {
     color: var(--background-color);
     text-align: left;
     padding: 20px 5%;
-    font-size: var(--small-size);
     width: 100%;
+}
 
+footer p {
+    font-size: var(--small-size);
 }
