@@ -25,10 +25,85 @@
 
     <main> 
          <h1>Booking/contact</h1>
-        <section>
-            <h2>Select a class</h2>
+
+        <section class="booking-open-class">
+            <h2>Book Your Class</h2>
+
+            <div class="open-class-selection">
+                <h3>This Week's Open Class</h3>
+                <h4>60 minutes · Commercial/Hiphop</h4>
+
+                 <label class="checkbox-option">
+                    <input type="checkbox" name="openclass" value="Open Class - 250">
+                    Saturday (Date to be announced), 250 NOK
+                </label>
+
+                <label class="checkbox-option">
+                    <input type="checkbox" name="openclass" value="Open Class - 100">
+                    Saturday (Date to be announced), 100 NOK (Special course price)
+                </label>
+
+            </div>
+        </section>
+
+        <section class="booking-classes">
+            <h2>Choose one or more classes</h2>
+            <p class="class-intro">Select the courses or individual classes you would like to attend.</p>
+
+            <div class="course-selection">
+            <h3>10-Week Courses</h3>
+            <h4>90 minutes per class · Once a week</h4>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="course" value="Commercial/Hiphop - Beginner">
+                Commercial/Hiphop Beginner
+            </label>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="course" value="Commercial/Hiphop - Intermediate">
+                Commercial/Hiphop Intermediate
+            </label>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="course" value="Jazz - Beginner">
+                Jazz Beginner
+            </label>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="course" value="Jazz - Intermediate">
+                Jazz Intermediate
+            </label>
+
+            <h3>Drop-in/Trial Classes</h3>
+            <h4>Book an individual class without committing to a full course.</h4>
+
+             <label class="checkbox-option">
+                <input type="checkbox" name="dropin" value="Commercial/Hiphop - Beginner">
+                Commercial/Hiphop Beginner
+            </label>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="dropin" value="Commercial/Hiphop - Intermediate">
+                Commercial/Hiphop Intermediate
+            </label>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="dropin" value="Jazz - Beginner">
+                Jazz Beginner
+            </label>
+
+            <label class="checkbox-option">
+                <input type="checkbox" name="dropin" value="Jazz - Intermediate">
+                Jazz Intermediate
+            </label>
+
+            <p>250 NOK per individual class · Subject to availability</p>
+
+            </div>
             
         </section>
+
+
 
         <section class="booking" id="booking"> 
             <h2>Your Details</h2>
@@ -78,8 +153,13 @@
                 <button type="submit">Submit Booking</button>
                 <p id="confirmation" aria-live="polite"></p>
 
+                <p>I'll get back to you by email to confirm your booking.</p>
+
             </form>
         </section>
+
+
+
 
         <section class="contact">
             

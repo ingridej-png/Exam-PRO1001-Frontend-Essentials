@@ -557,6 +557,92 @@ h1 {
     margin-bottom: 8px;
 }
 
+h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.open-class-selection h3 {
+    font-family: var(--header-font);
+    font-size: var(--h3-size);
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.course-selection h3 {
+    font-family: var(--header-font);
+    font-size: var(--h3-size);
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    margin-bottom: 10px;
+    padding: 10px;
+}
+
+.course-selection p{
+    font-size: var(--small-size);
+    marging-bottom: 10px;
+}
+
+h4 {
+    font-family: var(--body-font);
+    font-size: var(--h4-size);
+    color: var(--contrast-color);
+    margin-bottom: 15px;
+    padding: 2px;
+    font-weight: 550;
+
+}
+
+.booking-open-class {
+    max-width: 700px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 30px 0 50px;
+
+}
+
+.booking-classes {
+    max-width: 700px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 30px 0 50px;
+}
+
+.open-class-selection {
+    background-color: var(--background-color);
+    border:1px solid var(--primary-color);
+    border-radius: 5px;
+    padding: 20px 16px;
+}
+
+.course-selection {
+    background-color: var(--background-color);
+    border:1px solid var(--primary-color);
+    border-radius: 5px;
+    padding: 20px 16px;
+}
+
+.checkbox-option {
+    display: flex;
+    flex-direction: row;
+    font-family: var(--body-font);
+    font-size: var(--nav-size);
+    color: var(--text-color);
+    gap: 8;
+    margin-bottom: 10px;
+}
+
+.checkbox-option input{
+    width: 16px;
+    height: 16px;
+    accent-color: var(--contrast-color);
+    cursor: pointer;
+    margin-bottom: 12px;
+    margin-right: 10px;
+}
+
 .booking {
     max-width: 700px;
     width: 90%;
@@ -583,7 +669,7 @@ h1 {
 #bookingform {
     background-color: var(--background-color);
     border:1px solid var(--primary-color);
-    border-radius: 4px;
+    border-radius: 5px;
     padding: 20px 16px;
 }
 
@@ -616,6 +702,7 @@ h1 {
     outline-offset: 2px;
 }
 
+
 #bookingform button {
     width: 100%;
     margin: 0;
@@ -641,7 +728,7 @@ h1 {
     padding: 30px 0 50px;
     background-color: var(--background-color);
     border:1px solid var(--primary-color);
-    border-radius: 4px;
+    border-radius: 5px;
     padding: 20px 16px;
 }
 
