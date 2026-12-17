@@ -52,3 +52,53 @@ if (bookButton) {
         window.location.href = "booking.html";
     });
 }
+
+
+// API Map
+
+const mapElement = document.getElementById("map");
+
+async function loadMap() {
+    if (!mapElement) {
+        return;
+    }
+    
+    const address = "Frysjaveien 33A, 0884 Oslo, Norway";
+
+    const apiUrl = `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&q=${encodeURIComponent(address)}`;
+
+    try {
+        const response = await fetch(apiUrl);
+        if (!response.ok) {
+            throw new Error("Could not show the address.");
+        }
+
+        const data = await response.json();
+
+        if(data.length === 0) {
+            throw new Error("Address not found.");
+        }
+
+        const latitude = Number(data[0].lat);
+        const longitude = Number (data[0].lon);
+
+        const map = L.map("map").setView(
+            [latitude, longitude], 16
+        );
+
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+            maxZoom: 19
+        }).addTo(map);
+
+        L.marker([latitude, longitude]).addTo(map)
+            .bindPopup("Dance Classes By Ingrid J");
+
+    } catch(error) {
+        console.error("Map error", error);
+        mapElement.textContent =
+        "The map could not be loaded. Try again later.";
+    }
+}
+
+loadMap();

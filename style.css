@@ -859,6 +859,20 @@ footer p {
 
 
 
+/* Map Api */
+
+.map-container {
+    width: 100%;
+    height: 350px;
+}
+
+#map {
+    width: 100%;
+    height: 100%;
+
+}
+
+
 
 /* Mobile */
 
