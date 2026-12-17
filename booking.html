@@ -26,19 +26,102 @@
     <main> 
          <h1>Booking/contact</h1>
         <section>
-            <h2>Booking Information</h2>
-            <p>Fill in the form below to book a class:</p>
+            <h2>Select a class</h2>
+            
         </section>
 
-        <section>
-            <h2>Contact Information</h2>
-            <p>If you have any questions, please contact me at:</p>
-            <p>Email: ingridj@example.com</p>
+        <section class="booking" id="booking"> 
+            <h2>Your Details</h2>
+            <p class="form-intro">Fill out the form </p>
+
+            <form id="bookingform">
+                <div class="form">
+                    <label for="firstname"><strong>First Name:</strong></label>
+                <input 
+                  type="text" 
+                  id="firstname"
+                  name="firstname"
+                  placeholder="Your First Name" 
+                  required>
+                </div>
+
+                <div class="form">
+                    <label for="lastname"><strong>Last Name</strong></label>
+                    <input
+                    type="text"
+                    id="lastname"
+                    name="lastname"
+                    placeholder="Your Last Name" 
+                    required>
+                </div>
+
+                <div class="form">
+                    <label for="email"><strong>Email:</strong></label>
+                    <input 
+                    type="email" 
+                    id="email"
+                    name="email"
+                    placeholder="Your email" 
+                    required>
+                </div>
+
+                <div class="form">
+                    <label for="phonenumber"><strong>Phone Number</strong></label>
+                    <input
+                    type="text"
+                    id="phonenumber"
+                    name="phonenumber"
+                    placeholder="000 00 000"
+                    required>
+                </div>
+
+                <button type="submit">Submit Booking</button>
+                <p id="confirmation" aria-live="polite"></p>
+
+            </form>
         </section>
 
-        <section> 
-            <h2>Where to find the studio</h2>
-            <p>The studio is located at "skriv inn adresse"</p>
+        <section class="contact">
+            
+            <div class=contact-heading>
+                <h2>Contact</h2>
+            <p class="contact-intro">Have questions about classes or bookings? Feel free to get in touch!</p>
+            </div>
+
+            <div class="contact-container">
+
+                <div class="contact-item">
+                    <h3><strong>Email</strong></h3>
+                    <p>
+                        <a href="mailto:ingridj@danceclass.com">
+                        ingridj@danceclass.com
+                        </a>
+                    </p>
+
+                    <h3><strong>Phone</strong></h3>
+                    <p>
+                        <a href="tel:+4700000000">
+                            000 00 000
+                        </a>
+                    </p>
+        
+                    <h3><strong>Address</strong></h3>
+                    <p>
+                        <a href="https://maps.app.goo.gl/gYiEXX4XVcta9NdLA"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Frysjaveien 33a, 0884 Oslo
+                        </a>
+                    </p>
+                </div>
+
+                <div class="map-container">
+                    <div class="placeholder-map">Map will be displayed here</div>
+                </div>
+        
+            </div>
+
+
         </section>
 
 
