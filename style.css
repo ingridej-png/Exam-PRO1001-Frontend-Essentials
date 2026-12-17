@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 /* DESIGN VARIABLES */
 
 :root {
@@ -709,6 +713,34 @@ h1 {
     justify-content: center;
     align-items: center;
     color: var(--text-color);
+}
+
+
+/* Back to top button*/
+
+.back-to-top-container {
+    display: flex;
+    justify-content: flex-end;
+    padding: 20px 5%;
+}
+
+.back-to-top {
+    font-family: var(--body-font);
+    font-size: var(--small-size);
+    border: 1px solid var(--contrast-color);
+    color: var(--contrast-color);
+    background-color: var(--background-color);
+    border-radius: 20px;
+    display: inline-block;
+    padding: 12px 14px;
+    transition: all 0.2s ease;
+}
+
+.back-to-top:hover {
+    background-color: var(--secondary-color);
+    color: var(--contrast-color);
+    border: 1px solid var(--contrast-color);
+    
 }
 
 /* Footer */
