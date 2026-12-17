@@ -1,3 +1,6 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap');
+
 * {
     margin: 0;
     padding: 0;
@@ -31,8 +34,6 @@ html {
     --small-size: 14px;
     --nav-size: 16px;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap');
 
 
 h1, h2, h3, h4 {
@@ -241,8 +242,10 @@ main {
 }
 
 .hero p {
-    margin: 12px 60px;
+    margin: 12px auto;
     max-width: 600px;
+    width: 90%;
+    line-height: 1,5;
 }
 
 .dance-image {
@@ -563,7 +566,7 @@ h2 {
 }
 
 .open-class-selection h3 {
-    font-family: var(--header-font);
+    font-family: var(--heading-font);
     font-size: var(--h3-size);
     color: var(--text-color);
     background-color: var(--secondary-color);
@@ -572,7 +575,7 @@ h2 {
 }
 
 .course-selection h3 {
-    font-family: var(--header-font);
+    font-family: var(--heading-font);
     font-size: var(--h3-size);
     color: var(--text-color);
     background-color: var(--secondary-color);
@@ -582,7 +585,7 @@ h2 {
 
 .course-selection p{
     font-size: var(--small-size);
-    marging-bottom: 10px;
+    margin-bottom: 10px;
 }
 
 h4 {
@@ -627,16 +630,19 @@ h4 {
 .checkbox-option {
     display: flex;
     flex-direction: row;
+    align-items: flex-start;
     font-family: var(--body-font);
     font-size: var(--nav-size);
     color: var(--text-color);
-    gap: 8;
+    gap: 8px;
     margin-bottom: 10px;
+    
 }
 
 .checkbox-option input{
     width: 16px;
     height: 16px;
+    flex-shrink: 0;
     accent-color: var(--contrast-color);
     cursor: pointer;
     margin-bottom: 12px;
@@ -850,3 +856,119 @@ footer {
 footer p {
     font-size: var(--small-size);
 }
+
+
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    :root {
+        --h1-size: 40px;
+        --h2-size: 30px;
+        --h3-size: 22px;
+        --h4-size: 18px;
+        --body-size: 16px;
+        --small-size: 14px;
+        --nav-size: 16px;
+    }
+}
+
+
+@media (max-width:600px) {
+
+    .main-header {
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 15px 5%;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .book-button {
+        font-size: 14px;
+        padding: 10px 12px;
+    }
+
+    .dance-image {
+        height: 280px;
+    }
+
+    .image-container h2 {
+        font-size: var(--h3-size);
+        bottom: 20px;
+        padding: 0 10px;
+    }
+
+    .hero {
+        gap: 14px;
+    }
+
+    .schedule-container {
+        grid-template-columns: 1fr;
+    }
+
+    .schedule-card {
+        padding: 14px;
+    }
+
+    .description-container,
+    .price-container {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-open-class,
+    .booking-classes,
+    .booking {
+        width: 90%;
+        padding: 20px 0 30px;
+    }
+
+    .open-class-selection,
+    .course-selection,
+    #bookingform {
+        padding: 15px 10px
+    }
+
+    .checkbox-option {
+        font-size: 14px;
+    }
+
+    .contact {
+        width: 90%;
+        margin: 50px auto 30px;
+        padding: 15px 10px;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .map-container {
+        height: 250px;
+    }
+
+    .back-to-top {
+        padding: 10px 15px;
+    }
+}
+
+
+
+
