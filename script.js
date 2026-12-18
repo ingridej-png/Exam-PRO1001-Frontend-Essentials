@@ -53,6 +53,22 @@ if (bookButton) {
     });
 }
 
+// From read more to read less on Classes page
+
+const expandableSection = document.querySelectorAll("details");
+
+expandableSection.forEach(function(section) {
+    const summary = section.querySelector("summary");
+
+    section.addEventListener("toggle",function() {
+          if (section.open) {
+        summary.textContent = "Read less";
+    } else {
+        summary.textContent = "Read more";
+    }
+    });
+});
+
 
 // API Map
 
