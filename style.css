@@ -1,5 +1,4 @@
 
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap');
 
 * {
     margin: 0;
@@ -558,9 +557,10 @@ h1 {
     margin: 30px 0;
 }
 
-/* Booking page */
+/* Booking/contact */
 
-h1 {
+.booking-title {
+    font-size: clamp(30px, 8vw, 64px);
     text-align: center;
     margin-bottom: 8px;
 }
