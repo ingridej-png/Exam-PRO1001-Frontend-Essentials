@@ -44,6 +44,8 @@ h1, h2, h3, h4 {
 
 h1 {
     font-size: var(--h1-size);
+    text-align: center;
+    margin-bottom: 8px;
 }
 
 h2 {
@@ -71,6 +73,7 @@ small {
 nav {
     font-family: var(--body-font);
     font-size: var(--nav-size);
+    margin: 10px;
 }
 
 
@@ -99,15 +102,8 @@ nav {
     white-space: nowrap;
 }
 
-/* NAVIGATION */
 
-.main-nav {
-    display: flex;
-    align-items: center;
-    gap: 24px;
-}
-
-/* BOOKING BUTTON */
+/* Booking button */
 
 .book-button {
     background-color: var(--contrast-color);
@@ -249,7 +245,7 @@ main {
     margin: 12px auto;
     max-width: 600px;
     width: 90%;
-    line-height: 1,5;
+    line-height: 1.5;
 }
 
 .dance-image {
@@ -281,16 +277,9 @@ main {
 
 
 /* About page */
-h1 {
-    text-align: center;
-    margin-bottom: 8px;
-}
 
 h2 {
-    font-size: var(--h2-size);
-    font-family: var(--heading-font);
-    color: var(--text-color);
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 section {
@@ -317,10 +306,6 @@ section {
 
 /* Classes page */
 
-h1 {
-    text-align: center;
-    margin-bottom: 8px;
-}
 
 .weekly-schedule {
     padding: 20px 5%;
@@ -474,9 +459,6 @@ h1 {
 }
 
 .prices-section h2 {
-    font-size: var(--h2-size);
-    font-family: var(--heading-font);
-    color: var(--text-color);
     margin-bottom: 8px;
     text-align: center;
 }
@@ -599,7 +581,7 @@ h4 {
     color: var(--contrast-color);
     margin-bottom: 15px;
     padding: 2px;
-    font-weight: 550;
+    font-weight: 600;
 
 }
 
@@ -736,11 +718,10 @@ h4 {
     max-width: 700px;
     width: 90%;
     margin: 0 auto;
-    padding: 30px 0 50px;
     background-color: var(--background-color);
     border:1px solid var(--primary-color);
     border-radius: 5px;
-    padding: 20px 16px;
+    padding: 20px 15px;
 }
 
 .contact h2{
@@ -796,21 +777,16 @@ h4 {
     text-decoration: underline;
 }
 
-.map-container {
-    width: 100%;
-    height: 300px;
-    border: 1px solid var(--text-color);
-    border-radius: 8px;
-    overflow: hidden;
-}
+/* Map Api */
 
-.map-placeholder {
+#map {
     width: 100%;
     height: 100%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    color: var(--text-color);
+
+}
+.map-container {
+    width: 100%;
+    height: 350px;
 }
 
 
@@ -857,18 +833,7 @@ footer p {
 
 
 
-/* Map Api */
 
-.map-container {
-    width: 100%;
-    height: 350px;
-}
-
-#map {
-    width: 100%;
-    height: 100%;
-
-}
 
 
 
