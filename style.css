@@ -95,6 +95,11 @@ nav {
     text-decoration: none;
 }
 
+.logo,
+.book-button {
+    white-space: nowrap;
+}
+
 /* NAVIGATION */
 
 .main-nav {
@@ -708,13 +713,6 @@ h4 {
     outline-offset: 2px;
 }
 
-.booking-note {
-    text-align: center;
-    font-family: var(--body-font);
-    font-size: var(--body-size);
-    color: var(--text-color);
-    margin-top: 20px;
-}
 
 #bookingform button {
     width: 100%;
