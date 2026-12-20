@@ -516,11 +516,14 @@ section {
 
 .drop-in {
     background-color: var(--background-color);
-    padding: 12px;
+    padding: 16px;
     border-radius: 8px;
     box-shadow: 0 2px 4px rgba(34, 0, 17, 0.1);
     border: 2px solid var(--primary-color);
     grid-column: 1 / -1;
+    box-sizing: border-box;
+    width: clamp(90%, 92.5%, 95%);
+    margin: 24px auto 0;
 }
 
 .drop-in h3 {
